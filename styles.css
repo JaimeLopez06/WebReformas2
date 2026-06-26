@@ -1,0 +1,133 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f2f2;
+    color: #333;
+}
+
+/* HEADER */
+.header {
+    height: 70vh;
+    background: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.header-content {
+    background: rgba(255,255,255,0.85);
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 700px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* INTRO */
+.intro {
+    display: flex;
+    align-items: center;
+    padding: 60px 20px;
+    gap: 40px;
+    background: white;
+}
+
+.intro img {
+    width: 50%;
+    border-radius: 10px;
+}
+
+.intro-text {
+    width: 50%;
+}
+
+/* SERVICIOS */
+.servicios {
+    padding: 60px 20px;
+    background: #e8e8e8;
+    text-align: center;
+}
+
+.servicios-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.servicio {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* DESTACADO */
+.destacado {
+    background: #333;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* GALERÍA */
+.galeria {
+    padding: 60px 20px;
+    background: white;
+    text-align: center;
+}
+
+.galeria-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.galeria-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* CONTACTO */
+.contacto {
+    padding: 60px 20px;
+    background: #e8e8e8;
+    text-align: center;
+}
+
+.formulario {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
